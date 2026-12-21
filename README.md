@@ -158,3 +158,5 @@ report:
 ## 许可证
 
 [MITNC-1.0](LICENSE)
+
+声明与批量迁移脚本见 [知识需要公开化](https://github.com/wwxxzz666/open-knowledge-mitnc)。
