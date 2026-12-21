@@ -5,7 +5,7 @@
 [![Go](https://img.shields.io/badge/Go-1.26-blue?logo=go)](https://go.dev/)
 [![Wails](https://img.shields.io/badge/Wails-v2-blue?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEyIDJDNi40OCAyIDIgNi40OCAyIDEyczQuNDggMTAgMTAgMTAgMTAtNC40OCAxMC0xMFMyMC41MiAyIDEyIDJ6Ii8+PC9zdmc+)](https://wails.io/)
 [![Vue](https://img.shields.io/badge/Vue-3-brightgreen?logo=vue.js)](https://vuejs.org/)
-[![License](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 
 [简体中文](./README.md) | [English](./README_EN.md)
 
@@ -157,4 +157,4 @@ report:
 
 ## 许可证
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE)
